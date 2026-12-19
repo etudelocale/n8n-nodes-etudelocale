@@ -10,6 +10,8 @@ This is an n8n community node. It lets you use the [Étude Locale API](https://e
 
 Follow the [installation guide](https://docs.n8n.io/integrations/community-nodes/installation/) of the n8n community nodes documentation and enter `n8n-nodes-etudelocale`.
 
+The first npm release is on its way. Until then, clone this repository and run `npm install`, then `npm run dev`: n8n starts on your computer with the node loaded.
+
 ## Operations
 
 | Resource | Operation | What you get |
