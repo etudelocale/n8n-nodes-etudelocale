@@ -47,6 +47,8 @@ export class EtudeLocaleApi implements ICredentialType {
 			baseURL: 'https://etudelocale.fr/api/v1',
 			url: '/activites',
 			method: 'GET',
+			// The host of the API refuses the default User-Agent of n8n.
+			headers: { 'User-Agent': 'n8n-nodes-etudelocale' },
 		},
 	};
 }

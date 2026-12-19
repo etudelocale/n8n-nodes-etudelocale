@@ -1,6 +1,6 @@
 {
 	"name": "n8n-nodes-etudelocale",
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"description": "n8n node for the Étude Locale API: isochrones with residents, shops around an address, openings and closures, business sale prices and trade benchmarks in France",
 	"license": "MIT",
 	"homepage": "https://etudelocale.fr/en/isochrone-api/",

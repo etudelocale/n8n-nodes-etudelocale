@@ -3,7 +3,7 @@
 	"nodeVersion": "1.0",
 	"codexVersion": "1.0",
 	"categories": ["Data & Storage", "Analytics"],
-	"alias": ["isochrone", "catchment area", "places", "shops", "Insee", "Sirene", "France", "population", "geomarketing"],
+	"alias": ["Etude Locale", "isochrone", "catchment area", "places", "shops", "Insee", "Sirene", "France", "population", "geomarketing"],
 	"resources": {
 		"credentialDocumentation": [
 			{

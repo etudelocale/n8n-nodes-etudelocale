@@ -6,6 +6,7 @@ import {
 } from 'n8n-workflow';
 import { fields } from './fields';
 import { checkResponse, splitFeatures } from './output';
+import { USER_AGENT } from './userAgent';
 
 const get = (url: string): INodePropertyRouting => ({
 	request: { method: 'GET', url },
@@ -41,6 +42,7 @@ export class EtudeLocale implements INodeType {
 			headers: {
 				Accept: 'application/json',
 				'Content-Type': 'application/json',
+				'User-Agent': USER_AGENT,
 			},
 			ignoreHttpStatusErrors: true,
 			timeout: 180000,

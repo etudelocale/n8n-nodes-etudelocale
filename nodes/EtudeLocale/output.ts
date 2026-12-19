@@ -46,7 +46,7 @@ export async function splitFeatures(
 ): Promise<INodeExecutionData[]> {
 	if (!this.getNodeParameter('simplify', true)) return items;
 	const withGeometry = this.getNodeParameter('includeGeometry', false) as boolean;
-	return items.flatMap((item) =>
+	const areas = items.flatMap((item) =>
 		((item.json.features ?? []) as unknown as Feature[]).map(({ properties, geometry }) => {
 			const json: IDataObject = { ...properties };
 			if (geometry?.type === 'Point') {
@@ -55,7 +55,12 @@ export async function splitFeatures(
 			} else if (withGeometry) {
 				json.geometry = geometry as unknown as IDataObject;
 			}
-			return { json };
+			return json;
 		}),
 	);
+	// Same columns on every item: the area shared by several addresses has no address or minutes of its own.
+	const columns = [...new Set(areas.flatMap((json) => Object.keys(json)))];
+	return areas.map((json) => ({
+		json: Object.fromEntries(columns.map((column) => [column, json[column] ?? null])),
+	}));
 }
