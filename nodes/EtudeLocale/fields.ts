@@ -258,6 +258,7 @@ const limitFields: INodeProperties[] = [
 		typeOptions: { minValue: 1, maxValue: 500 },
 		default: 50,
 		description: 'Max number of results to return',
+		hint: 'Each started group of 20 rows is charged',
 		displayOptions: { show: { operation: SHOP } },
 		routing: query('limite'),
 	},

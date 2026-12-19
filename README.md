@@ -33,7 +33,7 @@ The names of the fields and of the trades are in French, as in the API: `habitan
 2. Create a key. It starts with `el_` and is shown once.
 3. In n8n, create an **Étude Locale API** credential and paste the key.
 
-An account includes 100 basic areas every month and 2 € of credit. After that, usage is prepaid: 0.01 € per area and 0.05 € for shops, openings and closures, sale prices, benchmarks and each paid option. A refused call is never charged.
+An account includes 100 basic areas every month and 2 € of credit. After that, usage is prepaid: 0.01 € per basic area, 0.05 € per area for each paid option, 0.10 € per 20 shops listed, 0.20 € per 20 openings and closures listed, 1.50 € per call for sale prices or benchmarks. A refused call is never charged. [Current prices](https://etudelocale.fr/carte-isochrone/api/#tarifs).
 
 ## Example workflows
 
