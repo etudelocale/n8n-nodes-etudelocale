@@ -1,0 +1,19 @@
+{
+	"node": "n8n-nodes-etudelocale.etudeLocale",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["Data & Storage", "Analytics"],
+	"alias": ["isochrone", "catchment area", "places", "shops", "Insee", "Sirene", "France", "population", "geomarketing"],
+	"resources": {
+		"credentialDocumentation": [
+			{
+				"url": "https://github.com/etudelocale/n8n-nodes-etudelocale#credentials"
+			}
+		],
+		"primaryDocumentation": [
+			{
+				"url": "https://github.com/etudelocale/n8n-nodes-etudelocale"
+			}
+		]
+	}
+}

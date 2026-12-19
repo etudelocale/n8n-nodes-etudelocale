@@ -1,0 +1,60 @@
+{
+	"name": "n8n-nodes-etudelocale",
+	"version": "0.1.0",
+	"description": "n8n node for the Étude Locale API: isochrones with residents, shops around an address, openings and closures, business sale prices and trade benchmarks in France",
+	"license": "MIT",
+	"homepage": "https://etudelocale.fr/en/isochrone-api/",
+	"keywords": [
+		"n8n-community-node-package",
+		"isochrone",
+		"france",
+		"insee",
+		"sirene",
+		"catchment-area",
+		"places",
+		"geojson"
+	],
+	"author": {
+		"name": "Étude Locale",
+		"email": "contact@etudelocale.fr"
+	},
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/etudelocale/n8n-nodes-etudelocale.git"
+	},
+	"bugs": {
+		"url": "https://github.com/etudelocale/n8n-nodes-etudelocale/issues"
+	},
+	"scripts": {
+		"build": "n8n-node build",
+		"build:watch": "tsc --watch",
+		"dev": "n8n-node dev",
+		"lint": "n8n-node lint",
+		"lint:fix": "n8n-node lint --fix",
+		"release": "n8n-node release",
+		"prepublishOnly": "n8n-node prerelease"
+	},
+	"files": [
+		"dist"
+	],
+	"n8n": {
+		"n8nNodesApiVersion": 1,
+		"strict": true,
+		"credentials": [
+			"dist/credentials/EtudeLocaleApi.credentials.js"
+		],
+		"nodes": [
+			"dist/nodes/EtudeLocale/EtudeLocale.node.js"
+		]
+	},
+	"devDependencies": {
+		"@n8n/node-cli": "*",
+		"eslint": "9.39.4",
+		"prettier": "3.8.3",
+		"release-it": "21.2.0",
+		"typescript": "5.9.3"
+	},
+	"peerDependencies": {
+		"n8n-workflow": "*"
+	}
+}
